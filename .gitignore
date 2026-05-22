@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.veai/
+
+# IDEs
+.idea/
+.vscode/
+
+# Catboost
+catboost_info/
+
+# Large datasets & images
+data/clean/Cat/
+data/clean/Dog/
+data/clean/data_clean_weather.csv
+data/raw/weatherAUS.csv
+
+# Model weights
+models/*.pth
